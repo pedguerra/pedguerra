@@ -15,7 +15,7 @@
     <img src="https://img.shields.io/badge/Aurea77-Platform-F76507?style=for-the-badge&logoColor=white" alt="Aurea77" />
   </a>
 
-  <br/><br/>
+  <br/>
 
   <img src="https://img.shields.io/badge/Open_to_Work-Available-238636?style=flat-square" alt="Open to work" />
 
